@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "limit": 20,
+  "total": 1,
+  "unread": 1,
+  "items": [
+    {
+      "id": "6b0c82bf0ebdf217311cf809",
+      "category": "message",
+      "title": "New message",
+      "body": "[APP-TEST] Mentor to college check-in",
+      "link": "/threads/6b0c82b10ebdf217311cf7f5",
+      "readAt": null,
+      "createdAt": "2026-11-29T19:53:35.558Z",
+      "critical": false
+    }
+  ]
+}

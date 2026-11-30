@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Opream App — Test Data Request</title>
+<style>
+  @page { size: A4; margin: 14mm; }
+  :root { --blue:#1D4DA1; --line:#d9e1f2; --soft:#eef3fc; --warn:#c2410c; --warnbg:#fff4ec; }
+  body { font-family: "Segoe UI", Arial, sans-serif; color:#1f1f24; font-size:10.5pt; line-height:1.45; margin:0; }
+  header { background:var(--blue); color:#fff; padding:14px 18px; border-radius:10px; margin-bottom:12px; }
+  header h1 { margin:0; font-size:16pt; }
+  header p { margin:2px 0 0; font-size:9.5pt; opacity:.9; }
+  h2 { color:var(--blue); font-size:12pt; margin:14px 0 6px; border-bottom:2px solid var(--line); padding-bottom:3px; }
+  h3 { font-size:10.5pt; margin:8px 0 3px; }
+  ul { margin:4px 0 6px 18px; padding:0; } li { margin:2px 0; }
+  table { width:100%; border-collapse:collapse; font-size:9.5pt; margin:4px 0; }
+  th { background:var(--soft); color:var(--blue); text-align:left; }
+  th, td { border:1px solid var(--line); padding:5px 7px; vertical-align:top; }
+  code { font-family:Consolas, monospace; font-size:9pt; background:#f3f5f9; padding:0 3px; border-radius:3px; }
+  .ar { direction:rtl; text-align:right; background:var(--soft); border-right:4px solid var(--blue); padding:8px 12px; border-radius:8px; }
+  .ar p { margin:3px 0; }
+  .cols { display:flex; gap:10px; }
+  .card { flex:1; border:1px solid var(--line); border-radius:8px; padding:8px 10px; }
+  .card h3 { margin-top:0; color:var(--blue); }
+  .ca { border:2px solid var(--warn); background:var(--warnbg); border-radius:10px; padding:10px 14px; margin:12px 0; }
+  .ca h2 { color:var(--warn); border:none; margin:0 0 4px; padding:0; }
+  .ca .ar { background:transparent; border-right-color:var(--warn); padding:2px 10px; margin-top:6px; }
+  .tag { display:inline-block; background:var(--warn); color:#fff; font-size:8.5pt; font-weight:700; padding:1px 8px; border-radius:10px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Opream Mobile App — Test Data Request</h1>
+  <p>Dev server: shredder-oak-lair.ngrok-free.dev · Mentor <code style="background:rgba(255,255,255,.15);color:#fff">mentor.test@nub.edu.eg</code> works · 29 Nov 2026</p>
+</header>
+
+<div class="ar">
+  <p>تطبيق الموبايل (طالب + مشرف) جاهز ومربوط بالـ API، لكن الداتا فاضية، والأدمن ممنوع (403) من إنشاء فرص وامتحانات وplacements، وتفعيل الطلبة بيتبعت بالإيميل بس.</p>
+  <p><b>المطلوب (اختيار واحد):</b> (أ) تعمل الـ Seed للطالب والمشرف بنفسك، <b>أو</b> (ب) تبعت حساب <b>Company Admin</b> وإحنا نعمل الـ Seed.</p>
+</div>
+
+<h2>1. Student accounts (needed in both options)</h2>
+<table>
+  <tr><th style="width:22%">Account</th><th>Needed</th></tr>
+  <tr><td>Student S1</td><td>Activated login (email + password), eligible, <b>not placed</b>: tests applying and the exam.</td></tr>
+  <tr><td>Students S2–S5</td><td>Activated logins, each with an <b>active placement under the mentor</b>: tests attendance, tasks and reports.</td></tr>
+</table>
+
+<h2>2. Seed data — Option A (you seed)</h2>
+<div class="cols">
+  <div class="card">
+    <h3>Student seed data</h3>
+    <ul>
+      <li><b>Season:</b> one Published season covering today.</li>
+      <li><b>Opportunities:</b> several published, with tracks, location, work mode, type, duration and description.</li>
+      <li><b>Exam:</b> one published exam linked to a student application.</li>
+      <li><b>Applications (S1):</b> one per status: pending, assessment, interview (scheduled), rejected, accepted with an offer.</li>
+      <li><b>Notifications</b> for the student (some unread).</li>
+    </ul>
+  </div>
+  <div class="card">
+    <h3>Instructor (Mentor) seed data</h3>
+    <ul>
+      <li><b>Placements:</b> S2–S5 active under the mentor, with mixed attendance levels.</li>
+      <li><b>Sessions:</b> past (with attendance records), one today, upcoming at the branch, and one pending excuse.</li>
+      <li><b>Tasks:</b> submissions pending review, graded and overdue.</li>
+      <li><b>Reports:</b> weekly reports pending and accepted.</li>
+      <li><b>Chat</b> thread with a student, plus <b>notifications</b> for the mentor.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="ca">
+  <h2>3. Company Admin account — Option B <span class="tag">ALTERNATIVE</span></h2>
+  <p>If you don't want to seed the data yourself, send a <b>Company Admin login</b> for <b>NUB Tech Hub</b> (<code>6b0b3863b7ac74a5afe3ea73</code>). With it we create all the student and instructor data in section 2 ourselves through the API (opportunities, exam, application decisions, offers, placements, interviews, sessions, tasks).</p>
+  <div class="ar"><p><b>حساب Company Admin:</b> لو مش هتعمل الـ Seed بنفسك، ابعت حساب Company Admin لشركة NUB Tech Hub، وإحنا هنعمل كل الداتا (طالب + مشرف) بنفسنا.</p></div>
+</div>
+
+<h2>4. Send back</h2>
+<ul>
+  <li>Student logins (email + password) for S1 and S2–S5.</li>
+  <li><b>Option A:</b> confirmation that the student and instructor data are seeded, <b>or Option B:</b> the Company Admin login.</li>
+</ul>
+</body>
+</html>

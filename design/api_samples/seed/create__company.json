@@ -1,0 +1,19 @@
+{
+  "id": "6b0c826b0ebdf217311cf7d3",
+  "name": "[APP-TEST] Company",
+  "taxId": "880000001",
+  "status": "Draft",
+  "rejectionReason": null,
+  "contract": {
+    "contractNumber": null,
+    "agreedCapacity": 0,
+    "startDate": null,
+    "endDate": null,
+    "status": "Draft",
+    "statusReason": null
+  },
+  "storage": {
+    "usedBytes": 0,
+    "quotaBytes": 524288000
+  }
+}

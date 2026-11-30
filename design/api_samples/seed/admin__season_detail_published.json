@@ -1,0 +1,11 @@
+{
+  "id": "6b06d1004b97a7656dda0558",
+  "title": "Season 2026 - 2027",
+  "status": "Published",
+  "startDate": "2026-12-01T09:00:00.000Z",
+  "endDate": "2027-02-01T09:00:00.000Z",
+  "maxApplicationsPerStudent": 3,
+  "attendanceThreshold": 75,
+  "passThreshold": 60,
+  "closedAt": null
+}

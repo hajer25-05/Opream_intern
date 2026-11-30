@@ -1,0 +1,18 @@
+{
+  "items": [
+    {
+      "id": "6b0c82ba0ebdf217311cf7fd",
+      "sender": "6b0b3867b7ac74a5afe3ea75",
+      "body": "[APP-TEST] Hello from Kareem — this thread is seeded test data for the mobile app.",
+      "retracted": false,
+      "createdAt": "2026-11-29T19:53:30.747Z"
+    },
+    {
+      "id": "6b0c82bd0ebdf217311cf805",
+      "sender": "6b06ccd84b97a7656dda04d0",
+      "body": "[APP-TEST] Reply from the college admin. Thanks, Kareem!",
+      "retracted": false,
+      "createdAt": "2026-11-29T19:53:33.964Z"
+    }
+  ]
+}

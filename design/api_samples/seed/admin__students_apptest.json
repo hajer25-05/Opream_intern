@@ -1,0 +1,43 @@
+{
+  "page": 1,
+  "limit": 20,
+  "total": 2,
+  "items": [
+    {
+      "id": "6b0c81570ebdf217311cf75d",
+      "universityId": "APPTEST0001",
+      "nationalId": "30401011234561",
+      "academicEmail": "apptest.sama@nub.edu.eg",
+      "firstName": "[APP-TEST] Sama",
+      "lastName": "Ahmed",
+      "department": "CS",
+      "track": "Frontend",
+      "mobile": "01012345671",
+      "personalEmail": "",
+      "isEligible": true,
+      "eligibilityReason": "",
+      "isArchived": false,
+      "isAtRisk": false,
+      "atRiskReason": null,
+      "hasLogin": true
+    },
+    {
+      "id": "6b0c818d0ebdf217311cf788",
+      "universityId": "APPTEST0002",
+      "nationalId": "30402021234562",
+      "academicEmail": "apptest.omar@nub.edu.eg",
+      "firstName": "[APP-TEST] Omar",
+      "lastName": "Mohamed",
+      "department": "CS",
+      "track": "Backend",
+      "mobile": "01012345672",
+      "personalEmail": "",
+      "isEligible": true,
+      "eligibilityReason": "",
+      "isArchived": false,
+      "isAtRisk": false,
+      "atRiskReason": null,
+      "hasLogin": true
+    }
+  ]
+}

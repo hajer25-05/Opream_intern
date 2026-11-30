@@ -1,0 +1,14 @@
+{
+  "error": {
+    "code": "MISSING_FIELDS",
+    "message": "Missing required fields: placementId, title, startTime, endTime",
+    "details": {
+      "missing": [
+        "placementId",
+        "title",
+        "startTime",
+        "endTime"
+      ]
+    }
+  }
+}

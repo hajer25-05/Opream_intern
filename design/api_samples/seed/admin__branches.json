@@ -1,0 +1,15 @@
+{
+  "items": [
+    {
+      "id": "6b0b3864b7ac74a5afe3ea74",
+      "companyId": "6b0b3863b7ac74a5afe3ea73",
+      "name": "Main Branch",
+      "location": {
+        "lng": 31.104,
+        "lat": 29.074
+      },
+      "geofenceRadius": 200,
+      "isActive": true
+    }
+  ]
+}

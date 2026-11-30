@@ -1,0 +1,11 @@
+{
+  "id": "6b0c81350ebdf217311cf73c",
+  "title": "[APP-TEST] Fall 2026",
+  "status": "Draft",
+  "startDate": "2026-10-01T00:00:00.000Z",
+  "endDate": "2027-02-28T23:59:59.000Z",
+  "maxApplicationsPerStudent": 3,
+  "attendanceThreshold": 75,
+  "passThreshold": 60,
+  "closedAt": null
+}

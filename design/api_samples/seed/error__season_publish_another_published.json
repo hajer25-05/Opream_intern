@@ -1,0 +1,6 @@
+{
+  "error": {
+    "code": "ANOTHER_SEASON_PUBLISHED",
+    "message": "Another season is already published"
+  }
+}

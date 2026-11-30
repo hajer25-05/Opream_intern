@@ -1,0 +1,15 @@
+{
+  "page": 1,
+  "limit": 20,
+  "total": 1,
+  "items": [
+    {
+      "id": "6b0c82b10ebdf217311cf7f5",
+      "subject": "[APP-TEST] Mentor to college check-in",
+      "restricted": false,
+      "isTicket": false,
+      "ticketStatus": null,
+      "lastMessageAt": "2026-11-29T19:53:34.531Z"
+    }
+  ]
+}

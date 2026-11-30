@@ -1,0 +1,6 @@
+{
+  "error": {
+    "code": "INVALID_PARTICIPANTS",
+    "message": "Some participants are not active"
+  }
+}

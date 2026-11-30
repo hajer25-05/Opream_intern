@@ -1,0 +1,14 @@
+# Local tooling / caches
+.gradle/
+**/android/.gradle/
+**/android/local.properties
+.DS_Store
+Thumbs.db
+
+# Promo / teaser video — all related files (sources, renders, reference, screenshots)
+promo/
+app/test/screens/promo_shots/
+*.mp4
+*.m4a
+*.pcm
+.idea/
